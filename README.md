@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Elizabeth Tello 👋
 
-<!--
-**etelloar/etelloar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Cloud Solutions | Technical Project Manager | PMP
 
-Here are some ideas to get you started:
+IT professional with extensive experience in technology
+project management, software development, infrastructure,
+cybersecurity and risk management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I combine enterprise technology experience with hands-on
+AI development to design practical, scalable and secure
+solutions.
+
+## 🚀 Featured Projects — ELISA Framework
+
+| Project | Description | Status |
+|---|---|---|
+| ELISA Transcribe | AI-powered audio and video transcription | Live |
+| Ask ELISA | Generative AI assistant with source citations | Prototype |
+| ELISA Vision | Computer vision and object detection using YOLO | Prototype |
+| ELISA Placa | AI-powered vehicle license plate recognition | In development |
+| AI Evaluation Lab | AI model evaluation, quality and risk analysis | Research |
+
+Explore the platform: [ELISA LAB](https://lab.elisatech.com)
+
+## 🛠️ Technical Skills
+
+- **AI & Data:** Python, Whisper, Mistral, Ollama, YOLO, SQL
+- **Cloud:** Azure, AWS, GCP, Cloudflare
+- **Development:** Python, JavaScript, Java, .NET, REST APIs
+- **Cybersecurity:** F5, SD-WAN, EDR, DLP, Anti-DDoS
+- **Governance:** Risk Management, AI Governance, ITIL, PMP
+- **Analytics:** Power BI, Machine Learning, Data Science
+
+## 🎓 Education & Credentials
+
+- Project Management Professional (PMP)
+- MIT Applied Data Science Program
+- Master's Degree in Risk Management
+- Microsoft Azure Data Fundamentals
+- ITIL v3
+
+## 🔬 Current Focus
+
+- AI solution architecture
+- Generative AI and computer vision
+- AI evaluation and responsible AI
+- Cloud and cybersecurity architecture
+
+## 🌐 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/elizabethtello/)
+- [ELISATECH](https://elisatech.com)
+- [ELISA LAB](https://lab.elisatech.com)
+- [Technology Blog](https://saguvirtual.blogspot.com/)
+
+---
+
+*Building practical AI solutions with a focus on
+innovation, security and business value.*
