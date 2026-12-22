@@ -14,11 +14,11 @@ solutions.
 
 | Project | Description | Status |
 |---|---|---|
-| ELISA Transcribe | AI-powered audio and video transcription | Live |
-| Ask ELISA | Generative AI assistant with source citations | Prototype |
-| ELISA Vision | Computer vision and object detection using YOLO | Prototype |
-| ELISA Placa | AI-powered vehicle license plate recognition | In development |
-| AI Evaluation Lab | AI model evaluation, quality and risk analysis | Research |
+| [ELISA Transcribe](https://github.com/etelloar/elisa-transcribe-portfolio) | AI-powered transcription | Live |
+| [Ask ELISA](https://github.com/etelloar/ask-elisa-portfolio) | Generative AI with source citations | Prototype |
+| [ELISA Vision](https://github.com/etelloar/elisa-vision-portfolio) | Computer vision and YOLO | Prototype |
+| [ELISA Placa](https://github.com/etelloar/elisa-placa-portfolio) | License plate recognition | In development |
+| [AI Evaluation Lab](https://github.com/etelloar/ai-evaluation-lab) | AI evaluation and model risk | Research |
 
 Explore the platform: [ELISA LAB](https://lab.elisatech.com)
 
